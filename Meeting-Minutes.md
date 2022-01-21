@@ -33,9 +33,14 @@ Assessed every member's knowledge and skill. Decided on the technologies we will
 
 ## 21 Jan 22
 Meeting with TA(Tarek): Described the overall idea behind the web store platform
-1. There will be 2 user options: Admin and Client
+1. There will be 2 separate entities: Admin and Client/User
 2. Both can Sign-in or Sign-up and require a login page
-3. Admin can ADD products to their store, ADD pictures, ADD prices and ADD a description of their product
+3. The Admin can:
+* * Add products to their store
+  * Add pictures
+  * Add prices
+  * Add a description of their product
+  * Remove products from their store
 4. The Client can:
 * * Browse product by names or categories
   * View the product and read the product details
@@ -47,3 +52,4 @@ Meeting with TA(Tarek): Described the overall idea behind the web store platform
   * See the sub-total cost, shipping fees and taxes during dummy payment
   * View their order(s) after dummy payment
   * Cancel their order(s) after dummy payment
+  * CANNOT have access shop admin privileges(cannot edit store)
