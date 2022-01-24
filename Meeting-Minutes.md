@@ -53,3 +53,6 @@ Meeting with TA(Tarek): Described the overall idea behind the web store platform
   * View their order(s) after dummy payment
   * Cancel their order(s) after dummy payment
   * CANNOT have access shop admin privileges(cannot edit store)
+
+## 23 Jan 22
+Reviewed each members progress with learning and setting up Django. Minh included pre-commit hooks and a auto-formatter(Black). We then created our Kanban board and generated a total of 3 epics and 12 user stories for our 3 core features. We agreed to meet on Thursday night to proceed with our sprint planning for sprint 2.
