@@ -1,4 +1,3 @@
-
 ***
 ## 16 Jan 22
 Assessed every member's knowledge and skill. Decided on the technologies we will work with. Proceeded to set up github repo and teach some basic git as well as good version controlling practices. This included commiting, creating a branch and creating pull&merge requests. We then planned our work week.
@@ -56,3 +55,8 @@ Meeting with TA(Tarek): Described the overall idea behind the web store platform
 
 ## 23 Jan 22
 Reviewed each members progress with learning and setting up Django. Minh included pre-commit hooks and a auto-formatter(Black). We then created our Kanban board and generated a total of 3 epics and 12 user stories for our 3 core features. We agreed to meet on Thursday night to proceed with our sprint planning for sprint 2.
+
+## 27 Jan 22
+Sprint 2 planning for 2 core features: mainly login, sign-in and sign-up page, create an admin and client DB model, and browsing features.
+The next day we will meet the TA for sprint 1 review and sprint 2 planning. We will further plan for sprint 2 on Sunday.
+* Ask TA for JSON data
