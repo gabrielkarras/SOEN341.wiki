@@ -61,3 +61,11 @@ Sprint 2 planning for 2 core features: mainly login, sign-in and sign-up page, c
 The next day we will meet the TA for sprint 1 review and sprint 2 planning. We will further plan for sprint 2 on Sunday.
 * Ask TA for JSON data
 * Ask TA for proper method of allocating sp for user stories/tasks/bugs
+
+## 28 Jan 22
+Meeting with TA(Tarek): Sprint 1 Evaluation 
+* Shared Github link with the TA
+* Had the TA look over the repository 
+* We explained to the TA that we completed everything that was required of us for sprint 1 and that we started planning our sprint 2
+* Got confirmation from the TA that the current progress made on our project is satisfactory 
+* Got confirmation that we are allowed to use a predetermined list of products and corresponding product information as the products to be added to the store's inventory 
