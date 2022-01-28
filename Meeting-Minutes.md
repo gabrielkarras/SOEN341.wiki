@@ -60,3 +60,4 @@ Reviewed each members progress with learning and setting up Django. Minh include
 Sprint 2 planning for 2 core features: mainly login, sign-in and sign-up page, create an admin and client DB model, and browsing features.
 The next day we will meet the TA for sprint 1 review and sprint 2 planning. We will further plan for sprint 2 on Sunday.
 * Ask TA for JSON data
+* Ask TA for proper method of allocating sp for user stories/tasks/bugs
