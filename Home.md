@@ -10,7 +10,3 @@ TBD
 
 ## Coding Style
 For Python we will follow the PEP8 style guide which will reinforced by "Black" auto-formatting tool.
-***
-
-
-***
