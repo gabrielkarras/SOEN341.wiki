@@ -69,3 +69,9 @@ Meeting with TA(Tarek): Sprint 1 Evaluation
 * We explained to the TA that we completed everything that was required of us for sprint 1 and that we started planning our sprint 2
 * Got confirmation from the TA that the current progress made on our project is satisfactory 
 * Got confirmation that we are allowed to use a predetermined list of products and corresponding product information as the products to be added to the store's inventory 
+
+## 30 Jan 22
+We decided to tackle the design of the system: 
+* we generated a flowchart diagram for both the Admin and Client user logic
+* we generated a database model for an admin, client, product, and cart db model
+* we generated a MVC architectural diagram for our system
