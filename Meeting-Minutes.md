@@ -75,3 +75,8 @@ We decided to tackle the design of the system:
 * we generated a flowchart diagram for both the Admin and Client user logic
 * we generated a database model for an admin, client, product, and cart db model
 * we generated a MVC architectural diagram for our system
+
+## 04 Feb 22
+Meeting with TA
+* Gave brief update of our work
+* Consider further looking into CI(Django template? Travis?)
