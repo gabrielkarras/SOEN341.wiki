@@ -86,4 +86,13 @@ Meeting with TA
 * Meet up with members during the week to tackle tasks
 * Setup Home page and views
 * Setup Django REST framework
-* Issue: Who will route URLS (React or Django)? 
+* Issue: Who will route URLS (React or Django)?
+
+## 13 Feb 22
+* Gab: Tested
+* Max: Search and Nav bar; Concerned with JSON data and Django
+* Minh: CI pipeline pushed
+* Mohammed: figure out bootstrap & React
+* Stefan: Product page(set up with React+Bootstrap); Wants backend to run
+* Victoria: Basic home page; Issues with setting up components into main
+* Merge Minh's branch, merge Gabe's cleaned up branch, set up initial DB models, and make sure Home/Product/Category Pages
