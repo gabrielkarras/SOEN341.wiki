@@ -80,3 +80,10 @@ We decided to tackle the design of the system:
 Meeting with TA
 * Gave brief update of our work
 * Consider further looking into CI(Django template? Travis?)
+
+## 06 Feb 22
+* Must add .yaml for CI pipeline into project
+* Meet up with members during the week to tackle tasks
+* Setup Home page and views
+* Setup Django REST framework
+* Issue: Who will route URLS (React or Django)? 
