@@ -7,4 +7,4 @@ Welcome to the SOEN341 wiki!
 [Flowchart](https://drive.google.com/file/d/1pZZ4HxCf3KytKwNy9ePJ6Mv5ryg2cVhJ/view?usp=sharing)
 
 ## Coding Style
-For Python we will follow the PEP8 style guide which will reinforced by "Black" auto-formatting tool.
+For Python we will follow the flek8 style guide which will reinforced by "Black" auto-formatting tool.
