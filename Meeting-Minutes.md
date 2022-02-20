@@ -96,3 +96,6 @@ Meeting with TA
 * Stefan: Product page(set up with React+Bootstrap); Wants backend to run
 * Victoria: Basic home page; Issues with setting up components into main
 * Merge Minh's branch, merge Gabe's cleaned up branch, set up initial DB models, and make sure Home/Product/Category Pages
+
+## 18 Feb 22
+Sprint Closure and Review session with TA. Recapped on our progress in which we created a home page for the website. The user can browse by categories or name of a product. The product store and details have been created but require a bit more cleaning. The models for store admin/user and products have been created. We now need to focus on the store admin's ability to add/edit their stores, and include the purchase cart and checkout.
