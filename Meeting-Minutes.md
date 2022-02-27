@@ -102,3 +102,6 @@ Sprint Closure and Review session with TA. Recapped on our progress in which we 
 
 ## 20 Feb 22
 Sprint 3 Meeting: Due to midterms we won't work for this first week(except for Stefan). We will need to complete the login/sign-in pages and authentication, allow the store admin to add/edit products to their store, implement a shopping cart for the client and a dummy payment method. We will need to include some test cases into the CI pipeline towards the end. For the repo, we need to include some arch diagrams and add acceptance criteria for each user story.
+
+## 27 Feb 22
+Post midterm meeting: Stefan partially completed the product page. Gabe will work on documentation tasks. Minh will continue with the Udemy tutorials to complete the login/sign-in page(Gabe will working with him as well). Max and Stefan will finish implementing the product pages and implement the shopping cart(will require redux). Mohammed will join Stefan and Max on front-end tasks. Victoria will try to implement the payment page in parallel to the shopping cart(Mohammed will help out Victoria as well).
