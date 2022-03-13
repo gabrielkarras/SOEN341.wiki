@@ -111,3 +111,5 @@ Completed architecture diagrams and user story acceptance criteria. We made prog
 
 ## 13 Mar 22
 Completed the product page. We have some issues with it, but those issues will be prioritized in the next sprint. We made progress on the shopping cart and checkout feature. We will need to focus on the store admin dashboard and including test cases for this week. We will meet up on Wednesday, 23 March to do out best to complete leftover features and by Thursday, 24 March we will perform an integration test.
+
+For next sprint: Focus on making the front-end "prettier/cleaner", refactor the codebase and fix the search bar as well as any leftover issues/bugs.
