@@ -110,6 +110,6 @@ Post midterm meeting: Stefan partially completed the product page. Gabe will wor
 Completed architecture diagrams and user story acceptance criteria. We made progress on the shopping cart, product details and check out pages(frontend).  We will need Victoria to push her updates into "testing" branch. For this week will need to complete the DB diagram, and finalize the login/sign-up process, and include a new task to create a store admin dashboard.
 
 ## 13 Mar 22
-Completed the product page. We have some issues with it, but those issues will be prioritized in the next sprint. We made progress on the shopping cart and checkout feature. We will need to focus on the store admin dashboard and including test cases for this week. We will meet up on Wednesday, 23 March to do out best to complete leftover features and by Thursday, 24 March we will perform an integration test.
+Completed the product page. We have some issues with it, but those issues will be prioritized in the next sprint. We made progress on the shopping cart and checkout feature. We will need to focus on the store admin dashboard and including test cases for this week. We will meet up on Wednesday, 23 March to do our best to complete leftover features and by Thursday, 24 March we will perform an integration test.
 
 For next sprint: Focus on making the front-end "prettier/cleaner", refactor the codebase and fix the search bar as well as any leftover issues/bugs.
