@@ -113,3 +113,9 @@ Completed architecture diagrams and user story acceptance criteria. We made prog
 Completed the product page. We have some issues with it, but those issues will be prioritized in the next sprint. We made progress on the shopping cart and checkout feature. We will need to focus on the store admin dashboard and including test cases for this week. We will meet up on Wednesday, 23 March to do our best to complete leftover features and by Thursday, 24 March we will perform an integration test.
 
 For next sprint: Focus on making the front-end "prettier/cleaner", refactor the codebase and fix the search bar as well as any leftover issues/bugs.
+
+## 18 March 22
+Completed merging and integration on Thursday and had some issues concerning login/signup pages. We presented our work to the TA during the sprint review and did not get any negative feedback(so that's nice).
+
+## 20 March 22
+For sprint 4 we need to prioritize Store Admin dashboard(to edit their store) and Orders page(where clients can view and edit their orders). Another important priority is to fix the login/signup pages. Otherwise, we'll need to improve the search bar, fix the Pets category and have at least 10 test cases.
