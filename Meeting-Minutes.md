@@ -119,3 +119,11 @@ Completed merging and integration on Thursday and had some issues concerning log
 
 ## 20 March 22
 For sprint 4 we need to prioritize Store Admin dashboard(to edit their store) and Orders page(where clients can view and edit their orders). Another important priority is to fix the login/signup pages. Otherwise, we'll need to improve the search bar, fix the Pets category and have at least 10 test cases.
+
+## 27 March
+- Gab: No updates, planning to finish test cases this week
+- Max: fixing search bar, needs help from stefan
+- Minh: Tried to look up fixes for signup/login-> To keep it simple, follow Udemy course template
+- Mohammed: Work on test cases with gab(this week)
+- Stefan: Worked with Victoria on Orders page, and tried cleaning up product cart
+- Victoria: same as Stefan
