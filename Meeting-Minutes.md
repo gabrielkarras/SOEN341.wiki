@@ -127,3 +127,18 @@ For sprint 4 we need to prioritize Store Admin dashboard(to edit their store) an
 - Mohammed: Work on test cases with gab(this week)
 - Stefan: Worked with Victoria on Orders page, and tried cleaning up product cart
 - Victoria: same as Stefan
+
+## 03 April
+- Gab: wrote a few test cases, need latest models for client/order; Will write more test cases and create presentation
+- Max: Not much, but looking for help from Minh on admin model
+- Minh: Implemented sign-in/signup backend, pushed client model, missing front end component(Max can contribute)
+- Mohammed: Write up test cases for front end(React)
+- Stefan: Worked on Order model
+- Victoria: Fixed PR from last night, needs Order model once Stefan is done
+Orders page should display shipping information(total cost and shipping details, no need for listing products or product images)
+- Order id
+- Sub total
+- shipping cost
+- Tax
+- Total cost
+- cancel button( DELETE request?)
