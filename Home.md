@@ -9,5 +9,7 @@ Welcome to the SOEN341 wiki!
 
 
 [UML](https://lucid.app/documents/view/c73a5a4b-24b0-4bba-a7c0-d13ab457f16d)
+
+
 [Block diagram](https://lucid.app/documents/view/252192c8-e60b-43ec-af06-29aa1cae1c00)
 
